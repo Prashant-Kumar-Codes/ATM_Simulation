@@ -1,4 +1,9 @@
-import random   #<-----------I have used random for Generating random account number
+# importing all the modules 
+from create_account import create_account
+from deposit import deposit
+from check_balance import balance
+from withdraw import withdraw
+from delete_account import delete_account
 
 '''Welcome to the Banking System Simulator!
 In this simulator, you can:
@@ -18,16 +23,15 @@ print("\tWelcome to Banking System Simulator!")
 print("In this simulator, you can perform various banking operations:")
 
 
-while True:															#<----------- For Continuous loop
+while True:		#For Continuous loop
     print("1. Create Account")
     print("2. Delete Account")
-    print("3. Show all Bank Customers Account")
-    print("4. Deposit")
-    print("5. Withdraw")
-    print("6. Check Balance")
-    print("7. Exit")
+    print("3. Deposit")
+    print("4. Withdraw")
+    print("5. Check Balance")
+    print("6. Exit")
 
-    choice = input("Enter your choice: ").strip()    #<------For Choosing task to do
+    choice = input("Enter your choice: ").strip()    # For Choosing task to do
 
     if choice == '1':
         create_account()
@@ -36,18 +40,15 @@ while True:															#<----------- For Continuous loop
         delete_account()
         
     elif choice == '3':
-        show_all()
-        
-    elif choice == '4':
         deposit()
         
-    elif choice == '5':
+    elif choice == '4':
         withdraw()
         
-    elif choice == '6':
-        check_balance()
+    elif choice == '5':
+        balance()
         
-    elif choice == '7':
+    elif choice == '6':
         break
     
     else:
