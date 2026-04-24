@@ -2,7 +2,7 @@ from utils import bank_accounts
 
 def withdraw():
     
-    account_number = input("Enter account number: ")
+    account_number = int(input("Enter account number: "))
     
     if account_number in bank_accounts:
         amount = float(input("Enter withdrawal amount: "))

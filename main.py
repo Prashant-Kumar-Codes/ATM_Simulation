@@ -4,6 +4,7 @@ from deposit import deposit
 from check_balance import balance
 from withdraw import withdraw
 from delete_account import delete_account
+from utils import bank_accounts
 
 '''Welcome to the Banking System Simulator!
 In this simulator, you can:
@@ -24,15 +25,16 @@ print("In this simulator, you can perform various banking operations:")
 
 
 while True:		#For Continuous loop
-    print("1. Create Account")
+    print("\n1. Create Account")
     print("2. Delete Account")
     print("3. Deposit")
     print("4. Withdraw")
     print("5. Check Balance")
-    print("6. Exit")
+    print("6. Exit\n")
 
     choice = input("Enter your choice: ").strip()    # For Choosing task to do
-
+    print()
+    
     if choice == '1':
         create_account()
         
@@ -47,7 +49,7 @@ while True:		#For Continuous loop
         
     elif choice == '5':
         balance()
-        
+    
     elif choice == '6':
         break
     
